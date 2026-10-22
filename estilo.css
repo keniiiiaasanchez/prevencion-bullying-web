@@ -1,0 +1,63 @@
+/* Selecciona el cuerpo general de la página para configurar los estilos base */
+body {
+    /* Elimina los márgenes predeterminados que los navegadores colocan alrededor de la pantalla */
+    margin: 0;
+    /* Define la tipografía principal como Arial, usando sans-serif como respaldo */
+    font-family: Arial, sans-serif;
+    /* Ajusta la separación vertical entre las líneas de texto para mejorar la lectura */
+    line-height: 1.6;
+    /* Cambia el color general del texto en toda la pantalla a un gris muy oscuro */
+    color: #292929;
+    /* Establece un color de fondo suave (tonalidad gris/lila muy clara) para la pantalla */
+    background: #f7f4f8;
+}
+
+/* Selecciona la cabecera (<header>) para aplicar diseño en la parte superior */
+header {
+    /* Coloca un fondo de color morado/fucsia oscuro en la cabecera */
+    background: #8e246f;
+    /* Cambia el color del texto dentro de la cabecera a blanco para que contraste */
+    color: white;
+    /* Centra horizontalmente todo el texto y elementos contenidos en la cabecera */
+    text-align: center;
+    /* Añade un espacio interno de 28 píxeles arriba/abajo y 16 píxeles a los lados */
+    padding: 28px 16px;
+}
+
+/* Selecciona el contenedor principal (<main>) para limitar su ancho y centrarlo */
+main {
+    /* Limita el ancho máximo que puede ocupar el contenido principal a 850 píxeles */
+    max-width: 850px;
+    /* Añade 24px de margen arriba/abajo y centra automáticamente el bloque horizontalmente */
+    margin: 24px auto;
+    /* Añade un espacio de relleno interno de 0 arriba/abajo y 16px a la izquierda y derecha */
+    padding: 0 16px;
+}
+
+/* Selecciona cada etiqueta de sección (<section>) para darles aspecto de tarjetas */
+section {
+    /* Establece un fondo blanco para cada sección, separándolas visualmente del fondo general */
+    background: white;
+    /* Añade un espacio de relleno interno de 18 píxeles en todos los lados de la sección */
+    padding: 18px;
+    /* Crea un espacio de separación de 18 píxeles debajo de cada sección en la pantalla */
+    margin-bottom: 18px;
+    /* Redondea las esquinas de cada sección con un radio de 10 píxeles */
+    border-radius: 10px;
+}
+
+/* Selecciona todos los títulos de nivel 2 (<h2>) para cambiar su color en la pantalla */
+h2 { color: #8e246f; }
+
+/* Selecciona todos los enlaces (<a>) para cambiar su color y darles grosor de fuente */
+a { color: #7a1d61; font-weight: bold; }
+
+/* Selecciona el pie de página (<footer>) para estilizar la parte inferior */
+footer {
+    /* Centra horizontalmente el texto dentro del pie de página */
+    text-align: center;
+    /* Añade un espacio de relleno interno de 18 píxeles alrededor del pie de página */
+    padding: 18px;
+    /* Establece un color de fondo gris claro/lila sutil para el pie de página */
+    background: #ece5ed;
+}
