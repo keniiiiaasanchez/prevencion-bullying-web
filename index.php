@@ -1,82 +1,148 @@
-<!-- Indica al navegador que el documento utiliza el estándar HTML5 -->
-<!DOCTYPE HTML>
-<!-- Etiqueta raíz que abre el documento HTML e indica que el idioma principal es español -->
+
+<!DOCTYPE html>
 <html lang="es">
-<!-- Abre la sección de cabecera que contiene metadatos y configuraciones invisibles para el usuario -->
 <head>
-    <!-- Configura la codificación de caracteres en UTF-8 para mostrar correctamente tildes y eñes -->
     <meta charset="UTF-8">
-    <!-- Configura la ventana gráfica (viewport) para que la página sea responsiva en celulares y computadoras -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Muestra el texto "Prevencion del bullying" en la pestaña superior del navegador web -->
-    <title>Prevencion del bullying</title>
-    <!-- Enlaza la hoja de estilos "estilo.css" para aplicar diseño visual, colores y fuentes a la pantalla -->
-    <link rel="stylesheet" href="estilo.css">
-<!-- Cierra la sección de la cabecera -->
+    <title>Prevención del bullying</title>
+    <link rel="stylesheet" href="index.css">
 </head>
-<!-- Abre el cuerpo del documento, donde se encuentra todo el contenido visible en la pantalla -->
 <body>
-    <!-- Abre el contenedor semántico para la cabecera visible de la página -->
+
     <header>
-        <!-- Muestra en pantalla un título grande de nivel 1 con el texto "Hablemos del bullying" -->
-        <h1>Hablemos del bullying</h1>
-        <!-- Muestra en pantalla un párrafo pequeño que funciona como eslogan o subtítulo -->
-        <p>Una comunidad segura comienza con el respeto</p>
-    <!-- Cierra el contenedor de la cabecera -->
+        <div class="encabezado">
+            <img src="logotipo.png" alt="Logotipo del proyecto">
+            <div>
+                <h1>Hablemos del bullying</h1>
+                <p>Bienvenido a la pagina que crea felicidad y seguridad</p>
+            </div>
+        </div>
     </header>
 
-    <!-- Abre el contenedor principal que almacena el contenido central de la página -->
     <main>
-        <!-- Abre una sección temática dentro del contenido principal -->
-        <section>
-            <!-- Muestra en pantalla un título de nivel 2 con la pregunta "¿Qué es el bullying?" -->
-            <h2>¿Qué es el bullying?</h2>
-            <!-- Muestra en pantalla un párrafo con la primera parte de la definición del concepto -->
-            <p>Es una conducta agresiva que se repite y en la que existe un desequilibrio de poder.
-            <!-- Muestra en pantalla la continuación del párrafo con los tipos de manifestaciones -->
-            Puede ser física, verbal, social o digital.</p>
-        <!-- Cierra la primera sección temática -->
-        </section>
 
         <section>
-            <!-- Muestra en pantalla un título de nivel 2 con la pregunta "¿Qué podemos hacer?" -->
-            <h2>¿Qué podemos hacer?</h2>
-            <!-- Abre una lista desordenada (con viñetas o puntos) en la pantalla -->
             <ul>
-                <!-- Muestra el primer elemento de la lista con una recomendación de prevención -->
-                <li>No compartir burlas, amenazas ni contenido humillante.</li>
-                <!-- Muestra el segundo elemento de la lista promoviendo el apoyo mutuo -->
-                <li>Apoyar a quien esté pasando por una situación difícil.</li>
-                <!-- Muestra el tercer elemento de la lista sugiriendo guardar evidencias -->
-                <li>Guardar evidencias de ciberacoso sin difundirlas.</li>
-                <!-- Muestra el cuarto elemento de la lista sugiriendo reportar a un adulto -->
-                <li>Informar a una persona adulta de confianza o al personal escolar.</li>
-            <!-- Cierra la lista desordenada -->
-            </ul>
-        <!-- Cierra la segunda sección -->
+            <h2>¿Qué es el bullying? y ¿Cuales son sus tipos?</h2>
+            <p>
+                El bullying son conductas negativas hacia una persona, haciendo bromas innecesarias o
+                comentarios pasivo agresivos. Es de suma importancia recalcar que el bullying no solo se da a nivel escolar,
+                este también se puede presentar de forma virtual y familiar.
+            </p>
+            <p>
+                Es importante recalcar que el bullying no es una simple broma, es necesario
+                que tomes con precaución los comentarios que haces, para ti pueden ser una simple broma
+                pero para otros puede ser el motivo de una de sus más grandes tristezas.
+            </p>
+            <h2>Tipos de bullying</h2>
+            <li>Fisico</li>
+            <li>Verbal</li>
+            <li>Psicologico</li>
+            <li>Social</li>
+            <li>Sexual</li>
+            <li>Cibernetico</li>
+            <img src="bullying1.jpg" alt="Imagen sobre el bullying" class="imagen-seccion">
+            <ul>
         </section>
 
         <section>
-            <!-- Muestra en pantalla un título de nivel 2 para la sección de reflexión -->
-            <h2>Mensaje para promover el respeto</h2>
-            <!-- Muestra en pantalla un párrafo con un mensaje de concientización y valores -->
-            <p>Las diferencias no justifican la violencia. Escuchar, acompañar y pedir ayuda
-            <!-- Muestra en pantalla la continuación del párrafo reflexivo -->
-            puede marcar la diferencia.</p>
-            <!-- Muestra en pantalla un párrafo que contiene un enlace interactivo hacia "contacto.php" -->
-            <p><a href="contacto.php">Enviar un mensaje general de convivencia</a></p>
-        <!-- Cierra la tercera sección -->
+            <h2>No lo promuevas, disminúyelo</h2>
+            <ul>
+                <li><strong>Es importante dejar en claro lo siguiente.
+                    En tu día a día, tú puedes creer que haces bromas inofensivas, pero
+                    no todas las personas sienten igual. Por esto, es necesario que consultes con tu círculo
+                    social si estas bromas para ellos son o no inofensivas.
+                </strong></li>
+
+                <li><strong>Toma nota ✍🏻 (Evita las siguientes acciones):</strong></li>
+
+                <li><blockquote>
+                    Excluir es también una forma de bullying, como recomendación evítalo, sin importar
+                    colores de piel ni clases sociales.
+                </blockquote></li>
+
+                <li><blockquote>
+                    Los golpes son una acción que a toda costa se deben de evitar, a pesar de todo,
+                    es vital no promover la violencia.
+                </blockquote></li>
+
+                <li><blockquote>
+                    Evita comentarios discriminatorios, ofensas físicas o maldiciones, es importante que el respeto
+                    sobresalga en cualquier situación, para una sana convivencia el respeto siempre será necesario.
+                </blockquote></li>
+            </ul>
+            <img src="bullying2.jpg" alt="Imagen sobre la prevención del bullying" class="imagen-seccion">
         </section>
-    <!-- Cierra el contenedor principal -->
+
+        <section>
+            <h2>¿Cómo puede afectar?</h2>
+            <p>
+                Es de suma importancia saber que el bullying no es un juego. Las consecuencias
+                pueden llegar desde la depresión, hasta el aislamiento social.
+            </p>
+            <p>
+                El bullying no es un juego, pues puede llegar a tener consecuencias irreversibles,
+                como lo es la muerte.
+            </p>
+        </section>
+
+        <section>
+            <h2>¿Qué podemos hacer para prevenirlo?</h2>
+            <ul>
+                <li><blockquote>
+                    Cada que presencies un caso de abuso o bullying es necesario que hables con cualquier superior a ti.
+                    Si no consideras esto un acto confiable, hazlo con tus padres, que directamente son las personas en
+                    este mundo en las que más puedes confiar.
+                </blockquote></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>¿Necesitas ayuda?</h2>
+            <p>
+                Si estás viviendo una situación de bullying o conoces a alguien
+                que la esté pasando, recuerda que no tienes que enfrentarlo solo.
+            </p>
+            <p>
+                <a href="botonayuda.php">Conoce nuestra página de ayuda</a>
+            </p>
+            <img src="bullying5.jpg" alt="Imagen de apoyo y ayuda" class="imagen-seccion">
+        </section>
+
+        <section>
+            <h2>Sala de desahogo</h2>
+            <p>
+                A veces compartir lo que sentimos puede hacer una gran diferencia.
+                En este espacio podrás expresar tus experiencias de manera anónima.
+            </p>
+            <p>
+                Leer casos parecidos al tuyo puede demostrarte que no estás solo,
+                te invitamos a conocer nuestra página de desahogo.
+            </p>
+            <p>
+                <a href="saladesahogo.php">Entrar a la sala de desahogo</a>
+            </p>
+            <img src="bullying6.jpg" alt="Imagen de la sala de desahogo" class="imagen-seccion">
+        </section>
+
+        <section>
+            <h2>Un mensaje para promover el respeto</h2>
+            <p>
+                Las diferencias no justifican la violencia. Cada persona merece
+                ser escuchada, respetada y aceptada. Pequeñas acciones pueden
+                generar grandes cambios.
+            </p>
+            <p>
+                <a href="reflexion.php">Enviar un mensaje general de convivencia</a>
+            </p>
+            <img src="bullying7.jpg" alt="Imagen para promover el respeto" class="imagen-seccion">
+        </section>
+
     </main>
 
-    <!-- Abre el pie de página real de la página -->
     <footer>
-        <!-- Muestra en pantalla el texto institucional del proyecto escolar -->
-        <p>Proyecto escolar de prevención y convivencia.</p>
-    <!-- Cierra el pie de página -->
+        <p>Página creada con fines educativos | 5 E</p>
     </footer>
-<!-- Cierra el cuerpo principal de la página -->
+
 </body>
-<!-- Cierra la etiqueta raíz de todo el documento HTML -->
 </html>
